@@ -24,6 +24,8 @@ I am currently a PhD student in Computer Science at University of Massachusetts 
 
 Before that I was an undergraduate student in Yao Class 03, [IIIS](https://iiis.tsinghua.edu.cn/en/), [Tsinghua University](https://www.tsinghua.edu.cn/en/), graduating in 2024. My major was Computer Science and Technology under the AI curriculum.
 
-My research interests lie in **Embodied AI, Language Models and Computer Vision**, especially how they can cooperate with each other. A long preserving goal of mine is to build agents that can physically interact with the real world, which requires development of both perception (vision, multi-modal) and decision making (RL, LLM, etc.).
+In summer 2025 I was a research intern at Alphabet in Mountain View, CA.
 
-Feel free to contact me via email [ohweonfire@gmail.com](mailto:ohweonfire@gmail.com) or WeChat *EEEEEericKKK*.
+My research interests lie in **Embodied AI, Language Models and Computer Vision**, especially how they can cooperate with each other. My research goal is to build general world models that can perceive, understand and reason over the present, while providing thoughtful insights about the future. I believe a plausible way to achieve this is by combining language, vision, decision-making models and/or video generation models.
+
+Feel free to contact me via email [sunlichen@umass.edu](mailto:sunlichen@umass.edu) or WeChat *EEEEEericKKK*.
